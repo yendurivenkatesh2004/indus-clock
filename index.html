@@ -1,0 +1,12 @@
+<body>
+<h2>Montessori Indus Residential School</h2> 
+<h2 id="clock"></h2> 
+<script>
+ function showTime()
+ { 
+ date = new Date()
+document.getElementById("clock") .innerHTML = date.toLocaleTimeString()
+ } 
+setInterval(showTime, 1000)
+ </script> 
+</body>
